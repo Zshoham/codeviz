@@ -1,0 +1,20 @@
+[workspace]
+authors = ["Zshoham <ShohamZarfti@gmail.com>"]
+channels = ["conda-forge"]
+name = "codeviz"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+test = "pytest -q"
+
+[dependencies]
+libclang = ">=21.1.8,<22"
+graphviz = ">=14.1.2,<15"
+python = ">=3.14.3,<3.15"
+pip = ">=26.0.1,<27"
+
+[pypi-dependencies]
+libclang = ">=18.1.1, <19"
+graphviz = ">=0.21, <0.22"
+pytest = ">=9.0.2, <10"
